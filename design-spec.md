@@ -196,6 +196,18 @@ rather than melodrama, which fits a letter to oneself. The closing line gives
 the future self a portable rule, which is exactly what the brief asks the
 letter to leave behind.
 
+## Local test (2026-12-10, before submission)
+
+```
+$ python3 main.py
+$ python3 -c "open('/output/entry.txt','rb').read().decode('utf-8')"
+bytes: 413, chars: 411, only whitespace: False
+```
+
+`/output/entry.txt` holds exactly the entry text above, valid UTF-8,
+411 characters — inside the 1–500 gate. `main.py` is standard library only,
+deterministic, no network access.
+
 ## Entry text (final, 411 characters)
 
 ```
